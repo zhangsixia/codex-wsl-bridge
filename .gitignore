@@ -1,0 +1,8 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*~
+
+# Keep the repo clean of personal runbook artifacts
+codex_inbox.md
+*.log
